@@ -26,7 +26,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 001 | [Visual Basic Today: VB.NET and Legacy VB6](chapters/001-visual-basic-today-vbnet-and-legacy-vb6.md) | Complete (examples; exercises solved) |
 | 002 | [.NET Runtime, SDK, and Visual Studio Setup](chapters/002-dotnet-runtime-sdk-and-visual-studio-setup.md) | Complete (examples; exercises solved) |
 | 003 | [Your First Visual Basic Console Application](chapters/003-your-first-visual-basic-console-application.md) | Complete (examples; exercises solved) |
-| 004 | [Project Structure, Compilation, and Execution](chapters/004-project-structure-compilation-and-execution.md) | Planned |
+| 004 | [Project Structure, Compilation, and Execution](chapters/004-project-structure-compilation-and-execution.md) | Complete (examples; exercises solved) |
 | 005 | [Visual Basic Syntax, Statements, and Comments](chapters/005-visual-basic-syntax-statements-and-comments.md) | Planned |
 | 006 | [Identifiers, Variables, and Constants](chapters/006-identifiers-variables-and-constants.md) | Planned |
 | 007 | [Data Types, Type Inference, and Nullability](chapters/007-data-types-type-inference-and-nullability.md) | Planned |
