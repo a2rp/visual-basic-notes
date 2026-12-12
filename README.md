@@ -63,7 +63,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 038 | [Performance, Publishing, and Deployment](chapters/038-performance-publishing-and-deployment.md) | Complete (examples; exercises solved) |
 | 039 | [Capstone: Console Expense Tracker](chapters/039-capstone-console-expense-tracker.md) | Complete (examples; exercises solved) |
 | 040 | [Capstone: Desktop Inventory Manager](chapters/040-capstone-desktop-inventory-manager.md) | Complete (examples; exercises solved) |
-| 041 | [Quick Reference, Glossary, and Further Learning](chapters/041-quick-reference-glossary-and-further-learning.md) | Planned |
+| 041 | [Quick Reference, Glossary, and Further Learning](chapters/041-quick-reference-glossary-and-further-learning.md) | Complete (examples; exercises solved) |
 
 ## Suggested prerequisites and tools
 
