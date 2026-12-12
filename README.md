@@ -36,7 +36,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 011 | [Conditional Logic: If and Select Case](chapters/011-conditional-logic-if-select-case-and-patterns.md) | Complete (examples; exercises solved) |
 | 012 | [Loops: For, While, Do, and Loop Control](chapters/012-loops-for-while-do-and-loop-control.md) | Complete (examples; exercises solved) |
 | 013 | [Arrays, Multidimensional Arrays, and Indexing](chapters/013-arrays-multidimensional-arrays-and-indexing.md) | Complete (examples; exercises solved) |
-| 014 | [Strings and Text Processing](chapters/014-strings-text-processing-and-interpolation.md) | Planned |
+| 014 | [Strings and Text Processing](chapters/014-strings-text-processing-and-interpolation.md) | Complete (examples; exercises solved) |
 | 015 | [Subs, Functions, Parameters, and Return Values](chapters/015-subs-functions-parameters-and-return-values.md) | Planned |
 | 016 | [Scope, Modules, Optional Arguments, and Recursion](chapters/016-scope-modules-optional-arguments-and-recursion.md) | Planned |
 | 017 | [Error Handling, Exceptions, and Validation](chapters/017-error-handling-exceptions-and-validation.md) | Planned |
