@@ -55,7 +55,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 030 | [Asynchronous Programming: Tasks and Await](chapters/030-asynchronous-programming-tasks-and-await.md) | Complete (examples; exercises solved) |
 | 031 | [HttpClient and Web APIs](chapters/031-http-clients-and-web-apis.md) | Complete (examples; exercises solved) |
 | 032 | [Databases, SQL, and ADO.NET](chapters/032-databases-sql-and-ado-net.md) | Complete (examples; exercises solved) |
-| 033 | [Windows Forms Desktop Applications](chapters/033-windows-forms-desktop-applications.md) | Planned |
+| 033 | [Windows Forms Desktop Applications](chapters/033-windows-forms-desktop-applications.md) | Complete (examples; exercises solved) |
 | 034 | [WPF Desktop Applications and Data Binding](chapters/034-wpf-desktop-applications-and-data-binding.md) | Planned |
 | 035 | [Debugging, Testing, and Code Quality](chapters/035-debugging-testing-and-code-quality.md) | Planned |
 | 036 | [NuGet and Dependency Management](chapters/036-nuget-packages-and-dependency-management.md) | Planned |
