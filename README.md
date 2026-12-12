@@ -60,7 +60,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 035 | [Debugging, Testing, and Code Quality](chapters/035-debugging-testing-and-code-quality.md) | Complete (examples; exercises solved) |
 | 036 | [NuGet and Dependency Management](chapters/036-nuget-packages-and-dependency-management.md) | Complete (examples; exercises solved) |
 | 037 | [Configuration, Logging, and Application Security](chapters/037-configuration-logging-and-application-security.md) | Complete (examples; exercises solved) |
-| 038 | [Performance, Publishing, and Deployment](chapters/038-performance-publishing-and-deployment.md) | Planned |
+| 038 | [Performance, Publishing, and Deployment](chapters/038-performance-publishing-and-deployment.md) | Complete (examples; exercises solved) |
 | 039 | [Capstone: Console Expense Tracker](chapters/039-capstone-console-expense-tracker.md) | Planned |
 | 040 | [Capstone: Desktop Inventory Manager](chapters/040-capstone-desktop-inventory-manager.md) | Planned |
 | 041 | [Quick Reference, Glossary, and Further Learning](chapters/041-quick-reference-glossary-and-further-learning.md) | Planned |
