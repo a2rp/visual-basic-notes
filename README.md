@@ -46,7 +46,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 021 | [Inheritance, Polymorphism, and Overriding](chapters/021-inheritance-polymorphism-and-overriding.md) | Complete (examples; exercises solved) |
 | 022 | [Interfaces, Abstract Classes, and Composition](chapters/022-interfaces-abstract-classes-and-composition.md) | Complete (examples; exercises solved) |
 | 023 | [Generics and Reusable Types](chapters/023-generics-and-reusable-types.md) | Complete (examples; exercises solved) |
-| 024 | [Collections: Lists, Dictionaries, and Sets](chapters/024-collections-lists-dictionaries-and-sets.md) | Planned |
+| 024 | [Collections: Lists, Dictionaries, and Sets](chapters/024-collections-lists-dictionaries-and-sets.md) | Complete (examples; exercises solved) |
 | 025 | [LINQ: Querying Collections and Data](chapters/025-linq-querying-collections-and-data.md) | Planned |
 | 026 | [Delegates, Lambda Expressions, and Events](chapters/026-delegates-lambda-expressions-and-events.md) | Planned |
 | 027 | [Files, Directories, and Streams](chapters/027-files-directories-and-streams.md) | Planned |
