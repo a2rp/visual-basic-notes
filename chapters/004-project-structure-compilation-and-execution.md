@@ -81,6 +81,12 @@ dotnet build .\HelloVisualBasic\HelloVisualBasic.vbproj
 dotnet run --project .\HelloVisualBasic\HelloVisualBasic.vbproj
 ```
 
+### Worked example: trace one build from source to output
+
+Suppose `Program.vb` contains `Console.WriteLine("Hello")` and the project file targets a framework installed on your machine. Run `dotnet build` from the project directory. The SDK reads the `.vbproj`, restores any needed packages, compiles `Program.vb`, and places the generated application files beneath a framework-specific folder in `bin/Debug/`. Then run `dotnet run`; the program starts and prints `Hello`. If you change the source to print `Hello, Mina!`, build and run again. You should see the new text because the source was recompiled. Editing a file under `bin/` would not be a reliable way to make that change: the next build can replace generated output from the source project.
+
+Try the same sequence with `dotnet clean`, then `dotnet build` and `dotnet run`. Cleaning removes prior output; it does not remove `Program.vb` or the project file. If a build fails, read the first compiler error, correct the source or project setting it identifies, and build again.
+
 The `--project` option helps avoid accidentally building a different project when a folder contains a solution and several project files.
 
 ## 4. What happens during a build?
