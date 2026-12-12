@@ -41,7 +41,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 016 | [Scope, Modules, Optional Arguments, and Recursion](chapters/016-scope-modules-optional-arguments-and-recursion.md) | Complete (examples; exercises solved) |
 | 017 | [Error Handling, Exceptions, and Validation](chapters/017-error-handling-exceptions-and-validation.md) | Complete (examples; exercises solved) |
 | 018 | [Enums, Structures, Tuples, and Value Types](chapters/018-enums-structures-tuples-and-value-types.md) | Complete (examples; exercises solved) |
-| 019 | [Classes, Objects, Fields, Properties, and Methods](chapters/019-classes-objects-fields-properties-and-methods.md) | Planned |
+| 019 | [Classes, Objects, Fields, Properties, and Methods](chapters/019-classes-objects-fields-properties-and-methods.md) | Complete (examples; exercises solved) |
 | 020 | [Constructors, Access Modifiers, and Encapsulation](chapters/020-constructors-access-modifiers-and-encapsulation.md) | Planned |
 | 021 | [Inheritance, Polymorphism, and Overriding](chapters/021-inheritance-polymorphism-and-overriding.md) | Planned |
 | 022 | [Interfaces, Abstract Classes, and Composition](chapters/022-interfaces-abstract-classes-and-composition.md) | Planned |
