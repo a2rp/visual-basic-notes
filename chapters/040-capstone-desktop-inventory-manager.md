@@ -15,6 +15,10 @@ The app stores product name, SKU, quantity, and unit price. A `DataGridView` dis
 - Load and save JSON with useful error messages.
 - Keep calculations and validation in a service, not scattered across click handlers.
 
+### Worked example: add a product
+
+Enter `Wireless Mouse` as the name, `MSE-100` as the SKU, `12` as the quantity, and `24.99` as the unit price. When the user selects **Add**, the form should parse `12` as an `Integer` and `24.99` as a `Decimal`, create an `InventoryItem`, and pass it to `InventoryService.Add`. The service accepts the item and the grid shows one row. If the user then enters `mse-100` with different capitalization, the service rejects it because SKUs are unique without regard to letter case. If the quantity is `many`, parsing fails before the service is called and the form displays a helpful validation message. This example traces one normal path and two invalid inputs through the app's separate UI and business-rule layers.
+
 ## 1. Create the Windows Forms project
 
 Create a Visual Basic Windows Forms App targeting a supported modern .NET version. In the designer, add these controls and assign their `Name` properties:
