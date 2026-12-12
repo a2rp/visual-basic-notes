@@ -52,7 +52,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 027 | [Files, Directories, and Streams](chapters/027-files-directories-and-streams.md) | Complete (examples; exercises solved) |
 | 028 | [JSON Serialization and Data Formats](chapters/028-json-serialization-and-data-formats.md) | Complete (examples; exercises solved) |
 | 029 | [Dates, Culture, and Globalization](chapters/029-dates-culture-and-globalization.md) | Complete (examples; exercises solved) |
-| 030 | [Asynchronous Programming: Tasks and Await](chapters/030-asynchronous-programming-tasks-and-await.md) | Planned |
+| 030 | [Asynchronous Programming: Tasks and Await](chapters/030-asynchronous-programming-tasks-and-await.md) | Complete (examples; exercises solved) |
 | 031 | [HttpClient and Web APIs](chapters/031-http-clients-and-web-apis.md) | Planned |
 | 032 | [Databases, SQL, and ADO.NET](chapters/032-databases-sql-and-ado-net.md) | Planned |
 | 033 | [Windows Forms Desktop Applications](chapters/033-windows-forms-desktop-applications.md) | Planned |
