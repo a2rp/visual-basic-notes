@@ -38,7 +38,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 013 | [Arrays, Multidimensional Arrays, and Indexing](chapters/013-arrays-multidimensional-arrays-and-indexing.md) | Complete (examples; exercises solved) |
 | 014 | [Strings and Text Processing](chapters/014-strings-text-processing-and-interpolation.md) | Complete (examples; exercises solved) |
 | 015 | [Subs, Functions, Parameters, and Return Values](chapters/015-subs-functions-parameters-and-return-values.md) | Complete (examples; exercises solved) |
-| 016 | [Scope, Modules, Optional Arguments, and Recursion](chapters/016-scope-modules-optional-arguments-and-recursion.md) | Planned |
+| 016 | [Scope, Modules, Optional Arguments, and Recursion](chapters/016-scope-modules-optional-arguments-and-recursion.md) | Complete (examples; exercises solved) |
 | 017 | [Error Handling, Exceptions, and Validation](chapters/017-error-handling-exceptions-and-validation.md) | Planned |
 | 018 | [Enums, Structures, Tuples, and Value Types](chapters/018-enums-structures-tuples-and-value-types.md) | Planned |
 | 019 | [Classes, Objects, Fields, Properties, and Methods](chapters/019-classes-objects-fields-properties-and-methods.md) | Planned |
