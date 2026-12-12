@@ -49,7 +49,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 024 | [Collections: Lists, Dictionaries, and Sets](chapters/024-collections-lists-dictionaries-and-sets.md) | Complete (examples; exercises solved) |
 | 025 | [LINQ: Querying Collections and Data](chapters/025-linq-querying-collections-and-data.md) | Complete (examples; exercises solved) |
 | 026 | [Delegates, Lambda Expressions, and Events](chapters/026-delegates-lambda-expressions-and-events.md) | Complete (examples; exercises solved) |
-| 027 | [Files, Directories, and Streams](chapters/027-files-directories-and-streams.md) | Planned |
+| 027 | [Files, Directories, and Streams](chapters/027-files-directories-and-streams.md) | Complete (examples; exercises solved) |
 | 028 | [JSON Serialization and Data Formats](chapters/028-json-serialization-and-data-formats.md) | Planned |
 | 029 | [Dates, Culture, and Globalization](chapters/029-dates-culture-and-globalization.md) | Planned |
 | 030 | [Asynchronous Programming: Tasks and Await](chapters/030-asynchronous-programming-tasks-and-await.md) | Planned |
