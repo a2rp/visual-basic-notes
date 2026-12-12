@@ -32,7 +32,7 @@ Visual Basic remains a supported .NET language with a stable design. Microsoft's
 | 007 | [Data Types, Type Inference, and Nullability](chapters/007-data-types-type-inference-and-nullability.md) | Complete (examples; exercises solved) |
 | 008 | [Conversions, Parsing, and Validation](chapters/008-conversions-parsing-and-validation.md) | Complete (examples; exercises solved) |
 | 009 | [Console Input, Output, and String Formatting](chapters/009-console-input-output-and-string-formatting.md) | Complete (examples; exercises solved) |
-| 010 | [Operators, Expressions, and Operator Precedence](chapters/010-operators-expressions-and-operator-precedence.md) | Planned |
+| 010 | [Operators, Expressions, and Operator Precedence](chapters/010-operators-expressions-and-operator-precedence.md) | Complete (examples; exercises solved) |
 | 011 | [Conditional Logic: If and Select Case](chapters/011-conditional-logic-if-select-case-and-patterns.md) | Planned |
 | 012 | [Loops: For, While, Do, and Loop Control](chapters/012-loops-for-while-do-and-loop-control.md) | Planned |
 | 013 | [Arrays, Multidimensional Arrays, and Indexing](chapters/013-arrays-multidimensional-arrays-and-indexing.md) | Planned |
